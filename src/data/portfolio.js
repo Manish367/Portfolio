@@ -12,7 +12,7 @@ export const profile = {
   phone: '+91 87308 07180',
   github: 'https://github.com/Manish367',
   linkedin: 'https://www.linkedin.com/in/monish-kumar-das-07662b17b/',
-  resume: '/MonishUpdatedResume.pdf',
+  resume: '/MonishUpdatedResume(1).pdf',
   summary:
     'Associate Salesforce Developer with professional experience in Apex, SOQL, Lightning Web Components (LWC), Flows, and Salesforce CRM customization, plus full-stack development hands on experience using the MERN stack. Currently expanding into Python-based data analysis and backend development (NumPy, Pandas, scikit-learn, Flask, FastAPI) through self-directed learning.'
 };
